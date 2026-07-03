@@ -15,6 +15,18 @@
       },
       "source": "./plugins/my-skills",
       "category": "productivity"
+    },
+    {
+      "name": "revenue-centric-design",
+      "description": "Product-design, conversion & behavioral-science principles for SaaS, distilled from Richard (@richardrx)",
+      "author": {
+        "name": "heliocosta-dev"
+      },
+      "source": {
+        "source": "github",
+        "repo": "heliocosta-dev/revenue-centric-design"
+      },
+      "category": "product-design"
     }
   ]
 }

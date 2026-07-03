@@ -2,9 +2,11 @@
 
 Robert's personal Claude Code marketplace — a collection of skills and agents.
 
-This repo is a **Claude Code plugin marketplace**. It ships one plugin,
-`my-skills`, containing the skills listed below. To use these skills inside
-Claude Code, you first add this repo as a marketplace, then install the plugin.
+This repo is a **Claude Code plugin marketplace**. It ships two plugins:
+`my-skills` (skills authored in this repo) and `revenue-centric-design`
+(a reference to an externally maintained skill, pulled live from its own
+GitHub repo). To use these skills inside Claude Code, you first add this repo
+as a marketplace, then install the plugin(s) you want.
 
 ## Installation
 
@@ -27,6 +29,7 @@ You can also point at a local clone or a full Git URL:
 
 ```
 /plugin install my-skills@agents-and-skills
+/plugin install revenue-centric-design@agents-and-skills
 ```
 
 Or browse interactively and install from the menu:
@@ -66,6 +69,22 @@ When this repo changes, refresh the marketplace and reinstall:
 | `refactor-module` | Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles. |
 | `terraform-search-import` | Discover existing cloud resources via Terraform Search and bulk-import them into Terraform management. |
 | `terraform-style-guide` | Generate Terraform HCL following HashiCorp's official style conventions and best practices. |
+
+## External plugin (`revenue-centric-design`)
+
+This marketplace also references
+[`heliocosta-dev/revenue-centric-design`](https://github.com/heliocosta-dev/revenue-centric-design)
+directly by GitHub source in `.claude-plugin/marketplace.json` — its files are
+**not** copied into this repo. `revenue-centric-design` is a distilled
+playbook of product-design, conversion, and behavioral-science principles for
+SaaS, maintained upstream by its author. Because it's referenced rather than
+vendored, `/plugin marketplace update agents-and-skills` always pulls
+whatever is on the upstream repo's default branch — no manual re-copying
+needed when it's updated.
+
+> The upstream skill carries a usage restriction from its author: it must not
+> be applied to gambling, betting, or casino products. See its `SKILL.md` for
+> details.
 
 ## Repo structure
 
