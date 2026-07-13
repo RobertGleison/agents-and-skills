@@ -27,6 +27,16 @@
         "repo": "heliocosta-dev/revenue-centric-design"
       },
       "category": "product-design"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "description": "Architecture review skill by Matt Pocock: scan a codebase for module-deepening opportunities, render a visual HTML report, then grill through the chosen refactor. Includes supporting skills codebase-design, domain-modeling, and grilling.",
+      "author": {
+        "name": "Matt Pocock",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "source": "./plugins/improve-codebase-architecture",
+      "category": "engineering"
     }
   ]
 }

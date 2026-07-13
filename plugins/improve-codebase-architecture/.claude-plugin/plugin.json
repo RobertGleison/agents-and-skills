@@ -1,0 +1,8 @@
+{
+  "name": "improve-codebase-architecture",
+  "description": "Scan a codebase for deepening opportunities with a visual HTML report, plus its supporting skills (codebase-design, domain-modeling, grilling). Vendored from mattpocock/skills (MIT).",
+  "author": {
+    "name": "Matt Pocock",
+    "url": "https://github.com/mattpocock/skills"
+  }
+}
